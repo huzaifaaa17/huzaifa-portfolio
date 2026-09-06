@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Huzaifa — DevOps &amp; Cloud Engineer</title>
+<meta name="description" content="Muhammad Huzaifa — Computer Science undergraduate and DevOps engineer enthusiast. Terraform, Kubernetes, Docker, AWS, Jenkins, CI/CD.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.15.1/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- progress + custom cursor -->
+<div class="scroll-bar" id="scrollBar"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__mark">MH</a>
+  <nav class="nav__links">
+    <a href="#about" data-hover>ABOUT</a>
+    <a href="#skills" data-hover>SKILLS</a>
+    <a href="#work" data-hover>WORK</a>
+    <a href="#contact" data-hover>CONTACT</a>
+  </nav>
+  <a href="#contact" class="nav__cta" data-hover>Hire me →</a>
+  <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" data-hover>ABOUT</a>
+  <a href="#skills" data-hover>SKILLS</a>
+  <a href="#work" data-hover>WORK</a>
+  <a href="#contact" data-hover>CONTACT</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__grain"></div>
+  <div class="hero__frame">
+    <span class="hero__frame-label">FIG. 01 — INDEX</span>
+    <span class="hero__frame-label">STATUS: <em id="statusText">DEPLOYED</em></span>
+  </div>
+
+  <div class="hero__main">
+    <p class="hero__eyebrow">Computer Science undergraduate — University of the Punjab</p>
+    <h1 class="hero__title">
+      <span class="line">Muhammad</span>
+      <span class="line hero__title-outline">Huzaifa<span class="hero__cursor">_</span></span>
+    </h1>
+    <div class="hero__sub-row">
+      <p class="hero__role">Building the pipes code ships through. <span class="serif-em">DevOps &amp; cloud infrastructure</span>, one broken build at a time.</p>
+      <div class="hero__photo-block">
+        <img src="assets/profile.jpeg" alt="Portrait of Muhammad Huzaifa" class="hero__photo">
+        <span class="hero__photo-tag">HUZAIFA.JPEG</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__terminal">
+    <div class="terminal__bar">
+      <span class="terminal__dot"></span><span class="terminal__dot"></span><span class="terminal__dot"></span>
+      <span class="terminal__title">huzaifa@devops:~</span>
+    </div>
+    <div class="terminal__body" id="terminalBody"></div>
+  </div>
+
+  <a href="#about" class="hero__scroll" data-hover>
+    <span>SCROLL</span>
+    <span class="hero__scroll-bar"><span></span></span>
+  </a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>TERRAFORM</span><span>•</span><span>KUBERNETES</span><span>•</span><span>DOCKER</span><span>•</span>
+    <span>AWS</span><span>•</span><span>JENKINS</span><span>•</span><span>ANSIBLE</span><span>•</span>
+    <span>GITHUB ACTIONS</span><span>•</span><span>PROMETHEUS</span><span>•</span><span>GRAFANA</span><span>•</span>
+    <span>TERRAFORM</span><span>•</span><span>KUBERNETES</span><span>•</span><span>DOCKER</span><span>•</span>
+    <span>AWS</span><span>•</span><span>JENKINS</span><span>•</span><span>ANSIBLE</span><span>•</span>
+    <span>GITHUB ACTIONS</span><span>•</span><span>PROMETHEUS</span><span>•</span><span>GRAFANA</span><span>•</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About</h2>
+  </div>
+
+  <div class="about__grid">
+    <div class="about__copy">
+      <p class="about__lead">I'm a Computer Science student (5th semester, University of the Punjab) with hands-on experience in DevOps tooling, cloud infrastructure, and backend-as-a-service platforms — Terraform, Ansible, Docker, Kubernetes, AWS, Jenkins, Firebase, and Supabase.</p>
+
+      <p>I like understanding systems from the ground up: not just writing code, but automating how it gets built, tested, and deployed. Recently I've been working on setting up complete pipelines — GitHub, Jenkins, AWS (EC2), Docker — with webhook-triggered builds that deploy automatically on every push, no manual steps involved.</p>
+
+      <p>I've also deployed a containerized React app using Kubernetes for orchestration, running the full stack (kubectl, minikube, service pods) on an AWS EC2 instance.</p>
+
+      <p>Still early in my degree, but I learn by building — shipping real projects, breaking things, and figuring out why they broke.</p>
+
+      <div class="about__callout">
+        <p><strong>Open for System Administrator &amp; DevOps internships</strong> and junior-level roles — DevOps Engineer, Cloud Engineer, System Administrator — plus freelance DevOps/cloud work and collaborating on anything that automates the boring parts so the interesting parts ship faster.</p>
+      </div>
+    </div>
+
+    <div class="about__facts">
+      <div class="fact-card">
+        <span class="fact-card__label">What I work with</span>
+        <ul class="fact-card__list">
+          <li><span class="fact-card__icon">🔧</span> Infrastructure as Code — Terraform, Ansible</li>
+          <li><span class="fact-card__icon">🐳</span> Containerization — Docker</li>
+          <li><span class="fact-card__icon">☸️</span> Orchestration — Kubernetes</li>
+          <li><span class="fact-card__icon">☁️</span> Cloud — AWS</li>
+          <li><span class="fact-card__icon">🔥</span> Backend-as-a-Service — Firebase, Supabase</li>
+          <li><span class="fact-card__icon">⚙️</span> CI/CD — Jenkins, GitHub Actions</li>
+        </ul>
+      </div>
+      <div class="fact-card fact-card--dark">
+        <span class="fact-card__label">Currently</span>
+        <p class="fact-card__big">5th<span>semester</span></p>
+        <span class="fact-card__label">Looking for</span>
+        <p class="fact-card__small">Internships &amp; junior roles in DevOps, Cloud, SysAdmin</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS (BENTO) ============ -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Skills</h2>
+  </div>
+
+  <div class="bento">
+    <div class="bento__cell bento__cell--wide" data-hover>
+      <i class="devicon-terraform-plain colored bento__icon"></i>
+      <span class="bento__name">Terraform</span>
+      <span class="bento__tag">Infrastructure as Code</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-kubernetes-plain colored bento__icon"></i>
+      <span class="bento__name">Kubernetes</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-docker-plain colored bento__icon"></i>
+      <span class="bento__name">Docker</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-amazonwebservices-plain-wordmark colored bento__icon"></i>
+      <span class="bento__name">AWS</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-ansible-plain colored bento__icon"></i>
+      <span class="bento__name">Ansible</span>
+    </div>
+    <div class="bento__cell bento__cell--wide" data-hover>
+      <i class="devicon-jenkins-line colored bento__icon"></i>
+      <span class="bento__name">Jenkins</span>
+      <span class="bento__tag">CI/CD pipelines</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-githubactions-plain colored bento__icon"></i>
+      <span class="bento__name">GitHub Actions</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-prometheus-original colored bento__icon"></i>
+      <span class="bento__name">Prometheus</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-grafana-plain colored bento__icon"></i>
+      <span class="bento__name">Grafana</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-linux-plain colored bento__icon"></i>
+      <span class="bento__name">Linux</span>
+    </div>
+    <div class="bento__cell bento__cell--wide" data-hover>
+      <i class="devicon-firebase-plain colored bento__icon"></i>
+      <span class="bento__name">Firebase</span>
+      <span class="bento__tag">Backend-as-a-Service</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-supabase-plain colored bento__icon"></i>
+      <span class="bento__name">Supabase</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-git-plain colored bento__icon"></i>
+      <span class="bento__name">Git</span>
+    </div>
+    <div class="bento__cell" data-hover>
+      <i class="devicon-nginx-original colored bento__icon"></i>
+      <span class="bento__name">Nginx</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK / PROJECTS CAROUSEL ============ -->
+<section class="work" id="work">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Selected Work</h2>
+  </div>
+
+  <div class="carousel" id="carousel">
+    <button class="carousel__arrow carousel__arrow--prev" id="prevBtn" aria-label="Previous project" data-hover>←</button>
+    <button class="carousel__arrow carousel__arrow--next" id="nextBtn" aria-label="Next project" data-hover>→</button>
+    <div class="carousel__track" id="carouselTrack">
+
+      <article class="project-card">
+        <div class="project-card__index">01 / 05</div>
+        <h3 class="project-card__title">CountryQuiz — K8s + AWS + Docker</h3>
+        <p class="project-card__desc">A React quiz app packaged into a Docker image and served with nginx, then orchestrated on Kubernetes. I provisioned an AWS EC2 instance, installed kubectl and minikube, created service pods, opened inbound ports, and verified the live connection end to end.</p>
+        <div class="project-card__stack">
+          <span>React</span><span>Docker</span><span>Kubernetes</span><span>AWS EC2</span><span>Nginx</span><span>Linux</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/huzaifaaa17/CountryQuiz-k8s-aws-docker" target="_blank" rel="noopener" data-hover>REPO ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__index">02 / 05</div>
+        <h3 class="project-card__title">Palette Forge — CI/CD Pipeline</h3>
+        <p class="project-card__desc">A full CI/CD pipeline wired through GitHub webhooks, Jenkins, and Vercel. Every push to main triggers a Jenkins job that builds, tests, and deploys automatically — authenticated with a Vercel token, no manual release step anywhere in the loop.</p>
+        <div class="project-card__stack">
+          <span>Jenkins</span><span>GitHub Webhooks</span><span>Vercel</span><span>CI/CD</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/huzaifaaa17/Palette-Forge" target="_blank" rel="noopener" data-hover>REPO ↗</a>
+          <a href="https://palette-forge-eight.vercel.app/" target="_blank" rel="noopener" data-hover>LIVE ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__index">03 / 05</div>
+        <h3 class="project-card__title">NeonFlix — Movie Booking System</h3>
+        <p class="project-card__desc">A full-stack movie booking &amp; management SPA with real-time seat selection across multiple showtimes, a watchlist, and payment status tracking. Ships with an admin dashboard for full CRUD and analytics, fully responsive end to end.</p>
+        <div class="project-card__stack">
+          <span>Vanilla JS</span><span>Node.js</span><span>Express</span><span>SQLite</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/huzaifaaa17/Movie-Management-System" target="_blank" rel="noopener" data-hover>REPO ↗</a>
+          <a href="https://neonflix-huzaifa23.onrender.com/" target="_blank" rel="noopener" data-hover>LIVE ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__index">04 / 05</div>
+        <h3 class="project-card__title">Terraform on AWS — IaC Progression</h3>
+        <p class="project-card__desc">A commit-by-commit Terraform course: EC2 provisioned with variables, locals and conditionals for reuse, depends_on for explicit ordering, modules for a clean DRY codebase, workspaces for dev/stage isolation, a registry module for VPC, and a versioned, encrypted S3 + DynamoDB backend for secure remote state.</p>
+        <div class="project-card__stack">
+          <span>Terraform</span><span>AWS</span><span>S3</span><span>DynamoDB</span><span>VPC</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/huzaifaaa17/ec2_using_terraform" target="_blank" rel="noopener" data-hover>REPO ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__index">05 / 05</div>
+        <h3 class="project-card__title">Dockerized Node.js App</h3>
+        <p class="project-card__desc">A custom Node.js application packaged into its own Docker image from scratch — built and tested through Play With Docker, covering images, volumes, and containers as the core building blocks of the workflow.</p>
+        <div class="project-card__stack">
+          <span>Node.js</span><span>Docker</span><span>Play With Docker</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/huzaifaaa17/my-node-app-docker-image" target="_blank" rel="noopener" data-hover>REPO ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="carousel__dots" id="carouselDots"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <span class="section-num section-num--light">04</span>
+    <h2 class="contact__title">Let's build<br>something that<br><span class="serif-em">doesn't break</span> in production.</h2>
+    <p class="contact__sub">Open for System Administrator &amp; DevOps internships, junior DevOps/Cloud roles, and freelance infrastructure work.</p>
+    <div class="contact__links">
+      <a href="https://github.com/huzaifaaa17" target="_blank" rel="noopener" class="contact__link" data-hover>
+        <span>GitHub</span><em>huzaifaaa17 ↗</em>
+      </a>
+      <a href="https://www.linkedin.com/in/muhammad-huzaifa-603455335/" target="_blank" rel="noopener" class="contact__link" data-hover>
+        <span>LinkedIn</span><em>muhammad-huzaifa ↗</em>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 Muhammad Huzaifa</span>
+  <span>Built with HTML, CSS &amp; JS — brutalist by choice</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
