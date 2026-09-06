@@ -1,5 +1,4 @@
-
-:root{
+ :root{
   --ink:      #0B0B0A;
   --paper:    #F0EEE4;
   --paper-2:  #E4E1D2;
@@ -31,7 +30,7 @@ section[id]{ scroll-margin-top:var(--nav-h); }
 
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior:auto; }
-  *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
+  *:not(.marquee__track){ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
 }
 
 body{
